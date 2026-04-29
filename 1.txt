@@ -1,0 +1,10 @@
+import java.util.Scanner;
+class Tax
+    {
+     public static void main(String args[])
+       int age,salary;
+       char gender[10];
+Scanner sc = new Scanner(System.in)
+System.out.println("Enter the Salary ");
+sc.salary=nextInt();
+}
